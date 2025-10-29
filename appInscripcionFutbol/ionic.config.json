@@ -1,0 +1,7 @@
+{
+  "name": "appInscripcionFutbol",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
